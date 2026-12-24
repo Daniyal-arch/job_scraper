@@ -6,6 +6,8 @@ etc. (English + German terminology) located in Karlsruhe, Germany and towns
 within ~30km. Runs on a GitHub Actions cron schedule and appends new matches
 to a Google Sheet.
 
+Design details (pipeline, matching rules, deduplication, trade-offs): [ARCHITECTURE.md](ARCHITECTURE.md).
+
 ## How it works
 
 1. Each module in `sources/` scrapes one job platform and returns a list of
